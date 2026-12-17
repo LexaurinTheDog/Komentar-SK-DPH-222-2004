@@ -1,10 +1,12 @@
 # Komentár k zákonu č. 222/2004 Z. z., o dani z pridanej hodnoty
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 > **Téma kapitoly:** Tento komentár vykladá **Zákon o dani z pridanej hodnoty (DPH)** — základný daňový kódex upravujúci nepriamu daň zo spotreby, harmonizovanú v rámci Európskej únie (smernica 2006/112/ES). Zákon nadobudol účinnosť 1. mája 2004 (dňom vstupu Slovenskej republiky do EÚ). Na rozdiel od viacerých iných komentovaných kódexov nemá formálne členenie na časti a hlavy — je systematizovaný priamo postupnosťou paragrafov, ktorá sleduje logiku daňového mechanizmu: vymedzenie predmetu dane a zdaniteľných osôb, miesto a čas zdaniteľného plnenia, základ dane a sadzby, oslobodenia od dane, odpočítanie dane, osobitné úpravy pre špecifické situácie (zlato, cestovné kancelárie, použitý tovar, malé podniky), povinnosti platiteľa (registrácia, fakturácia, daňové priznanie, kontrolný a súhrnný výkaz) a napokon rozsiahle prechodné ustanovenia reflektujúce dvadsaťročný vývoj zákona od vstupu do EÚ.
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 1. 2026**). Nevyužíva žiadnu živú právnu databázu. Táto prvá verzia obsahuje doslovné znenie a vecný výklad každého ustanovenia; judikatúra a kazuistika budú doplnené neskôr, rovnako ako u sesterských komentárov [Komentar-SK-TZ-300-2005](https://github.com/LexaurinTheDog/Komentar-SK-TZ-300-2005), [Komentar-SK-SSP-162-2015](https://github.com/LexaurinTheDog/Komentar-SK-SSP-162-2015), [Komentar-SK-ZP-311-2001](https://github.com/LexaurinTheDog/Komentar-SK-ZP-311-2001), [Komentar-SK-CSP-160-2015](https://github.com/LexaurinTheDog/Komentar-SK-CSP-160-2015), [Komentar-SK-TP-301-2005](https://github.com/LexaurinTheDog/Komentar-SK-TP-301-2005), [Komentar-SK-DP-563-2009](https://github.com/LexaurinTheDog/Komentar-SK-DP-563-2009), [Komentar-SK-ZR-36-2005](https://github.com/LexaurinTheDog/Komentar-SK-ZR-36-2005), [Komentar-SK-EP-233-1995](https://github.com/LexaurinTheDog/Komentar-SK-EP-233-1995) a [Komentar-SK-KR-7-2005](https://github.com/LexaurinTheDog/Komentar-SK-KR-7-2005).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 1. 2026**). Nevyužíva žiadnu živú právnu databázu. Táto prvá verzia obsahuje doslovné znenie a vecný výklad každého ustanovenia.
 
 ## Základné údaje
 

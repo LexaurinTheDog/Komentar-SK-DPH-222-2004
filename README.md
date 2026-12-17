@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 222/2004 Z. z., o dani z pridanej hodnoty
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 Odborný komentár k slovenskému zákonu o DPH — **176 paragrafových jednotiek** (§ 1 – § 88 vrátane písmenných vsuviek) s doslovným znením a vecným výkladom.
 
 Konsolidované znenie k **1. 1. 2026**, zdroj [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2004/222/20260101.html).
@@ -10,7 +12,7 @@ Viz [INDEX.md](INDEX.md) — kompletný prehľad kapitol. Podrobný popis metód
 
 ## Metóda
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo Slov-Lex), bez využitia živej právnej databázy. Necituje konkrétnu súdnu judikatúru v základnej verzii — tá bude doplnená v samostatnej neskoršej fáze, analogicky k sesterským komentárom [Komentar-SK-TZ-300-2005](https://github.com/LexaurinTheDog/Komentar-SK-TZ-300-2005), [Komentar-SK-SSP-162-2015](https://github.com/LexaurinTheDog/Komentar-SK-SSP-162-2015), [Komentar-SK-ZP-311-2001](https://github.com/LexaurinTheDog/Komentar-SK-ZP-311-2001), [Komentar-SK-CSP-160-2015](https://github.com/LexaurinTheDog/Komentar-SK-CSP-160-2015), [Komentar-SK-TP-301-2005](https://github.com/LexaurinTheDog/Komentar-SK-TP-301-2005), [Komentar-SK-DP-563-2009](https://github.com/LexaurinTheDog/Komentar-SK-DP-563-2009), [Komentar-SK-ZR-36-2005](https://github.com/LexaurinTheDog/Komentar-SK-ZR-36-2005), [Komentar-SK-EP-233-1995](https://github.com/LexaurinTheDog/Komentar-SK-EP-233-1995) a [Komentar-SK-KR-7-2005](https://github.com/LexaurinTheDog/Komentar-SK-KR-7-2005).
+Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo Slov-Lex), bez využitia živej právnej databázy.
 
 ## Licencia
 
