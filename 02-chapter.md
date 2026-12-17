@@ -333,6 +333,13 @@ Odsek 2 posúva miesto dovozu do neskoršej fázy, ak tovar pri vstupe na územi
 >
 > *(11) Pri dodaní tovaru zdaniteľnou osobou, ktorá uľahčuje dodanie tovaru na území Európskej únie a predaj tovaru na diaľku podľa § 8 ods. 7, a pri dodaní tohto tovaru tejto zdaniteľnej osobe sa za deň dodania tovaru a deň vzniku daňovej povinnosti považuje deň prijatia platby.*
 
+**Judikatúra (z miestnych zdrojov) — § 19**
+
+- <a name="jud-sk-124863"></a>*NS SR* [8Sžfk/45/2020](https://www.nsud.sk/data/att/2e7/507424.bf4684.pdf#page=5) — 2020-11-25, PDF, s. 5 · [karta rozhodnutia](judikatura/NS-SR-8Sžfk-45-2020.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2004/222/20200101.html#paragraf-19) sa líši od znenia v komentári.
+  > „Nepostačuje len samotné uvedenie DPH na faktúre, podstatné je, aby došlo k vzniku daňovej povinnosti v intenciách ustanovenia § 19 zákona o DPH, t. j. z titulu skutočného dodania tovaru.“
+- <a name="jud-sk-127266"></a>*NS SR* [2Sžfk/49/2017](https://www.nsud.sk/data/att/cb7/515189.c999c5.pdf#page=9) — 2020-02-26, PDF, s. 9 · [karta rozhodnutia](judikatura/NS-SR-2Sžfk-49-2017.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2004/222/20200101.html#paragraf-19) sa líši od znenia v komentári.
+  > „V tejto súvislosti je však potrebné uviesť, že nepostačuje len samotné uvedenie DPH na faktúre, podstatné je, aby došlo k vzniku daňovej povinnosti v intenciách ustanovenia § 19 zákona o DPH, t. j. z titulu skutočného dodania tovaru.“
+
 **Výklad:**
 
 Ustanovenie patrí k najvýznamnejším v celom zákone, keďže určuje okamih vzniku daňovej povinnosti pri dodaní tovaru a služby – teda kedy má platiteľ povinnosť priznať a odviesť daň. Základným pravidlom (odseky 1 a 2) je vznik daňovej povinnosti dňom dodania, pričom pri tovare je rozhodujúci moment nadobudnutia práva nakladať s ním ako vlastník (ekonomické, nie nutne civilnoprávne vlastníctvo), so špecifickými pravidlami pre nehnuteľnosti (deň odovzdania do užívania, ak je skorší ako zápis do katastra), stavby zhotovované na zákazku (deň odovzdania diela) a nájom s dojednaným prevodom vlastníctva (predajný nájom) podľa § 8 ods. 1 písm. c) (deň odovzdania nájomcovi).

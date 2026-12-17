@@ -1,5 +1,7 @@
 # INDEX — Komentár k zákonu č. 222/2004 Z. z., o dani z pridanej hodnoty
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 - [00-uvod.md](00-uvod.md) — Komentár k zákonu č. 222/2004 Z. z., o dani z pridanej hodnoty
 - [01-chapter.md](01-chapter.md) — Predmet dane, zdaniteľná osoba, registrácia (§ 1 – § 9a)
 - [02-chapter.md](02-chapter.md) — Dodanie tovaru a služby, miesto dodania, daňová povinnosť, oprava základu dane (§ 10 – § 25a)
