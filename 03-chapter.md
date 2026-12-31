@@ -300,6 +300,18 @@ Odsek 6 upravuje samostatnú skupinu oslobodení – dodania pre diplomatické m
 
 Dôležitou poistkou proti zneužitiu je odsek 9 – oslobodenie pri dodaní do iného členského štátu (vrátane premiestnenia vlastného tovaru) sa neuzná, ak dodávateľ nepodal súhrnný výkaz alebo v ňom uviedol nesprávne, nepravdivé či neúplné údaje, ibaže dostatočne odôvodní toto pochybenie. Súhrnný výkaz je totiž nástrojom kontrolného mechanizmu VIES, ktorý overuje symetriu medzi oslobodeným dodaním v jednom štáte a zdaneným nadobudnutím v druhom. Napokon odsek 10 vylučuje oslobodenie, ak dodávateľ nie je platiteľom dane.
 
+**Preverenie prepravy pri neúplných nákladných listoch.** V prípade za máj 2008 súd poukázal na chýbajúci údaj o vozidle aj potvrdenie o prevzatí a odovzdaní tovaru. Pri pochybnostiach o skutočnom dodaní do Českej republiky považoval overenie údajov o odberateľovi prostredníctvom výmeny informácií s českou daňovou správou za oprávnené.
+
+*NS SR, rozsudok zo dňa 24. 8. 2016, [6Sžf/2/2015](https://obcan.justice.sk/content/public/item/dea5027d-d4f2-442b-8128-814f048e4d44), ECLI:SK:NSSR:2016:1011201238.2.*
+
+**Rozpor medzi dokladmi a vyjadrením odberateľa.** Pri dodávkach za august 2008 súd hodnotil faktúry spolu so zisteniami u českého odberateľa. Jeho konateľ spochybnil rozsah dodávok aj vystavenie a podpis pokladničných dokladov. V spojení s nepriznaním nadobudnutia tovaru tieto zistenia viedli k záveru, že podmienky oslobodenia neboli preukázané.
+
+*NS SR, rozsudok zo dňa 24. 8. 2016, [6Sžf/3/2015](https://obcan.justice.sk/content/public/item/2a00df8f-b617-4fe5-aece-1db950693b0f), ECLI:SK:NSSR:2016:1011201237.2.*
+
+**Doklady o preprave a výpoveď odberateľa.** Pri dodávkach zo septembra 2008 krajský súd zohľadnil, že zástupca odberateľa potvrdil obchodnú spoluprácu, ale poprel fakturovaný objem dodávok a pravosť podpisov. Na dodacích listoch chýbali podpisy vodičov. Fyzické premiestnenie do iného členského štátu súd nepovažoval za preukázané.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 10. 9. 2014, [2S/101/2011](https://obcan.justice.sk/content/public/item/cd2029c2-c64b-43ce-a8a4-4db7789947f9), ECLI:SK:KSBA:2014:1011201233.5.*
+
 ### § 44 — Oslobodenie od dane pri nadobudnutí tovaru v tuzemsku z iného členského štátu
 
 > **§ 44**

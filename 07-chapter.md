@@ -597,6 +597,10 @@ Odseky 4 a 5 riešia osobitnú situáciu vyhlásenia a neskoršieho zrušenia ko
 
 ---
 
+**Začatie reštrukturalizačného konania počas zdaňovacieho obdobia.** V bodoch 35 a 36 kasačný súd posúdil august 2009 ako jedno zdaňovacie obdobie. Vo vtedajšom § 77 nenašiel podklad na jeho rozdelenie podľa dňa začatia reštrukturalizačného konania. Na obdobný záver vo veci preddavkov na daň zo závislej činnosti odkázal len v otázke delenia mesiaca.
+
+*NS SR, rozsudok zo dňa 25. 8. 2020, [10Sžfk/61/2018](https://obcan.justice.sk/content/public/item/2236b37e-ff04-4d59-8165-6bca0ab8b44b), ECLI:SK:NSSR:2020:1014200598.1.*
+
 ### § 78 — Daňové priznanie a splatnosť vlastnej daňovej povinnosti
 
 > **§ 78**
@@ -633,3 +637,11 @@ Odsek 2 rozlišuje lehotu podania priznania podľa charakteru platiteľa – tuz
 Odsek 3 rozširuje povinnosť podať priznanie aj na osoby, ktoré platiteľmi nie sú, ale vznikla im povinnosť platiť daň podľa § 69 (napríklad pri jednorazovom nadobudnutí tovaru z iného členského štátu alebo pri prijatí služby s prenosom daňovej povinnosti) – lehota je tu jednotne mesačná (25 dní od skončenia kalendárneho mesiaca), s praktickou úľavou, že sumy do 5 eur sa neplatia (de minimis pravidlo znižujúce administratívnu záťaž pri zanedbateľných sumách). Osobitné, kratšie lehoty (7 dní) platia pri nadobudnutí nového dopravného prostriedku osobou, ktorá nie je registrovaná pre daň (odsek 4) – ide o zrýchlené vysporiadanie dane pri jednorazových, ťažšie kontrolovateľných transakciách medzi súkromnými osobami, doplnené povinnosťou priložiť k priznaniu overenú kópiu dokladu o kúpe (odsek 5). Symetricky odsek 6 rieši opačnú situáciu – osoba, ktorá nie je platiteľom a príležitostne predá nový dopravný prostriedok do iného členského štátu, si môže v daňovom priznaní uplatniť odpočítanie dane, ktoré jej daňový úrad vráti do 30 dní.
 
 Odsek 7 stanovuje všeobecné požiadavky na obsah daňového priznania (údaje pre výpočet splatnej aj odpočítateľnej dane, hodnota oslobodených plnení) a jednotné pravidlo zaokrúhľovania na eurocenty. Odsek 8 vylučuje z pôsobnosti tohto ustanovenia daňové priznanie podávané v rámci osobitných úprav OSS/IOSS podľa § 68 a nasl., ktoré majú vlastný procesný režim upravený v týchto osobitných ustanoveniach. Odsek 9 napokon rieši nápravu situácie platiteľa, ktorý si nesplnil registračnú povinnosť včas – musí dodatočne podať priznania za všetky zdaňovacie obdobia, za ktoré v dôsledku tejto nedbalosti priznanie nepodal, a to chronologicky od prvého obdobia, čím sa zabezpečuje spätné zdanenie celej retroaktívne zisťovanej daňovej povinnosti.
+
+**Lehota na zaplatenie priznanej dane a omeškanie.** Pri DPH za august 2009 súd vychádzal z toho, že platiteľ podal priznanie 25. septembra, no daň v lehote nezaplatil. Pre posúdenie sankčného úroku bol rozhodujúci vznik nedoplatku po márnom uplynutí lehoty. Na účely reštrukturalizácie súd preto pracoval s dátumom 26. septembra 2009.
+
+*NS SR, rozsudok zo dňa 25. 8. 2020, [10Sžfk/61/2018](https://obcan.justice.sk/content/public/item/2236b37e-ff04-4d59-8165-6bca0ab8b44b), ECLI:SK:NSSR:2020:1014200598.1.*
+
+**Ústavný prieskum vysvetlenia splatnosti.** V bodoch 43 a 44 ústavný súd považoval za zrozumiteľnú úvahu, že sumu DPH bolo možné ustáliť po skončení celého zdaňovacieho obdobia. Pri hodnotení dôvodov všeobecných súdov spojil podanie priznania v lehote podľa ods. 1 so splatnosťou dane a následným posúdením prihlásenia pohľadávky, sankčného úroku a započítania.
+
+*Ústavný súd SR, uznesenie zo dňa 19. 1. 2021, [IV. ÚS 31/2021](https://www.ustavnysud.sk/docDownload/c7bc2550-3c0c-4235-bb3a-d9b4a3864a16).*

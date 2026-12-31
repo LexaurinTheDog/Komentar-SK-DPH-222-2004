@@ -164,6 +164,22 @@ Odsek 6 rozširuje právo na odpočítanie aj na činnosti vykonávané v zahran
 
 Zvyšné odseky riešia osobitné situácie: konkurz (kde je odpočítanie limitované len na prevádzkovanie podniku, nie na správu konkurznej podstaty), zahraničné osoby žiadajúce o vrátenie dane (ktoré si nemôžu súbežne uplatňovať odpočítanie cez priznanie, s výnimkou plnení, kde sú samy osobou povinnou platiť daň) a zahraničné osoby v osobitných úpravách OSS/IOSS (§ 68a až 68c), ktoré si popri tejto úprave môžu odpočítať daň súvisiacu s bežnou registráciou podľa § 5.
 
+**Následný predaj a pôvodný nákup.** Žalobca tvrdil, že nakúpený tovar predal ďalším subjektom. Najvyšší súd v bode 39 vysvetlil, že pri odpočítaní sa preverovali náležitosti obchodu zachytené na prijatej faktúre. Samotným ďalším predajom žalobca neodstránil pochybnosti o tomto obchode. Súd potvrdil rozsudok krajského súdu.
+
+*NS SR, rozsudok zo dňa 24. 1. 2017, [1Sžf/91/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=150130), ECLI:SK:NSSR:2017:6014200874.1.*
+
+**Prvotná kontrola pred uplatnením odpočtu.** Pri viacerých zdaňovacích obdobiach súd spojil účtovanie dokladu s prvotnou kontrolou oprávnenosti odpočtu. V bode 36 vysvetlil, prečo má zodpovedná osoba čerpať z hodnoverných poznatkov o dodaní. Pri posúdení žalobcovej obrany potom skúmal, či preukázal práve obchody uvedené na prijatých faktúrach.
+
+*NS SR, rozsudok zo dňa 24. 1. 2017, [1Sžf/22/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=150927), ECLI:SK:NSSR:2017:6014201706.1.*
+
+**Pochybnosti o dodaní na vstupe.** Pri odpočte za máj 2008 súd preveroval splnenie podmienok ods. 1 a ods. 2 písm. a) pri tuzemskej dodávke. Doklady podľa súdu nepreukázali, že spoločnosť uvedená na faktúrach tovar skutočne dodala. Tento dôvod nepriznania odpočtu súd posudzoval oddelene od oslobodenia pri následnom predaji do Českej republiky.
+
+*NS SR, rozsudok zo dňa 24. 8. 2016, [6Sžf/2/2015](https://obcan.justice.sk/content/public/item/dea5027d-d4f2-442b-8128-814f048e4d44), ECLI:SK:NSSR:2016:1011201238.2.*
+
+**Dokazovanie vlastného plnenia a preverovanie reťazca.** V spore o odpočítanie dane za september 2008 krajský súd odlíšil preverovanie pôvodu tovaru správcom dane od požiadavky, aby žalobca obstarával doklady iných subjektov. Takú požiadavku v preskúmavaných rozhodnutiach nezistil. Sporná ostala samotná existencia deklarovaného plnenia.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 10. 9. 2014, [2S/101/2011](https://obcan.justice.sk/content/public/item/cd2029c2-c64b-43ce-a8a4-4db7789947f9), ECLI:SK:KSBA:2014:1011201233.5.*
+
 ### § 49a
 
 > **§ 49a**
@@ -229,6 +245,14 @@ Kým § 49 upravuje vznik a rozsah hmotnoprávneho nároku na odpočítanie, § 
 Časové hľadisko uplatnenia je viazané na existenciu dokladu: odpočítanie sa vykoná najskôr v období vzniku práva a najneskôr v poslednom zdaňovacom období kalendárneho roka, v ktorom právo vzniklo — avšak len za predpokladu, že platiteľ má príslušný doklad do lehoty na podanie priznania za dané obdobie. Ak doklad chýba (napr. faktúra mešká), odpočítanie sa posúva do obdobia, keď platiteľ doklad skutočne dostane — teda mimoriadne ho to môže vytlačiť aj mimo bežný kalendárny rok vzniku práva. Táto konštrukcia bráni situácii, keď by platiteľ musel opravovať už podané priznania len kvôli oneskorenému doručeniu dokladu treťou stranou.
 
 Osobitný mechanizmus rieši prípad oneskorenej faktúry pri nadobudnutí tovaru z iného členského štátu, keď daňová povinnosť vznikla podľa pravidla 15. dňa nasledujúceho mesiaca (§ 20 ods. 1 písm. b)) — vtedy platiteľ nemusí odpočítanie posúvať do obdobia doručenia faktúry, ale môže ho uplatniť priamo v dodatočnom daňovom priznaní za pôvodné obdobie, ak má faktúru k dispozícii v čase jeho podania. Odsek 5 napokon formuluje samotnú techniku výpočtu dane na úhradu (alebo nadmerného odpočtu) — ako rozdiel medzi celkovou daňou na výstupe a celkovou odpočítateľnou daňou na vstupe za dané zdaňovacie obdobie.
+
+**Význam dodávateľskej faktúry v spore za august 2008.** Pri námietke neprimeraného dôkazného bremena súd posúdil ods. 1 písm. a) spolu s § 49 ods. 1 a ods. 2 písm. a). Vysvetlil, prečo predloženie faktúry za daných okolností nestačilo. Po preverení obchodného reťazca zostali pochybnosti o skutočnom dodaní fakturovaného tovaru.
+
+*NS SR, rozsudok zo dňa 24. 8. 2016, [6Sžf/3/2015](https://obcan.justice.sk/content/public/item/2a00df8f-b617-4fe5-aece-1db950693b0f), ECLI:SK:NSSR:2016:1011201237.2.*
+
+**Formálne doklady pri spochybnení existencie tovaru.** Pri posúdení odpočítania za september 2008 krajský súd vychádzal zo zistení, ktoré spochybnili reálnosť plnení v celom obchodnom reťazci. Za týchto okolností samotné predloženie formálne vyhotovených daňových dokladov nepovažoval za dostatočné.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 10. 9. 2014, [2S/101/2011](https://obcan.justice.sk/content/public/item/cd2029c2-c64b-43ce-a8a4-4db7789947f9), ECLI:SK:KSBA:2014:1011201233.5.*
 
 ### § 52 — Odpočítanie dane pri dodaní nového dopravného prostriedku
 
@@ -392,6 +416,10 @@ Zmena účelu použitia (odsek 3) pokrýva tri smery pohybu — od plného odpo�
 Odsek 4 rieši osobitnú situáciu nadobudnutia majetku formou nájmu (typicky finančný lízing s prevodom vlastníctva, keďže bežný operatívny nájom podľa § 8 ods. 1 písm. c) je vylúčený) — obdobie úpravy sa tu počíta od odovzdania do užívania, nie od nadobudnutia vlastníctva, čo zohľadňuje reálne ekonomické využívanie majetku. Technika samotného výpočtu úpravy (odsek 5) je založená na ročnom porovnávaní so stavom pri prvotnom použití, vykonáva sa v poslednom zdaňovacom období príslušného roka a postupuje sa podľa vzorca v prílohe č. 1 zákona; drobné výkyvy do 0,10 (10 percentuálnych bodov) sa z dôvodu proporcionality a administratívnej hospodárnosti neupravujú (odsek 6).
 
 Odsek 7 napokon rieši osobitne situáciu predaja (dodania) investičného majetku počas plynutia obdobia úpravy — namiesto zložitého ročného prepočítavania sa majetok až do konca pôvodného obdobia úpravy fiktívne považuje za používaný spôsobom zodpovedajúcim režimu jeho predaja: ak bol predaný s daňou alebo s oslobodením s nárokom na odpočítanie, počíta sa, akoby sa ďalej používal na plne odpočítateľnú činnosť; ak bol predaný oslobodene bez nároku, počíta sa opačne. Táto fikcia zjednodušuje vysporiadanie zostávajúcich rokov úpravy jednorazovo namiesto sledovania skutočného použitia u nového vlastníka, ktoré platiteľ-predávajúci ani nemôže ovplyvniť.
+
+**Neskoršia úprava odpočítanej dane ako argument obhajoby.** V trestnej veci týkajúcej sa priznania za jún 2015 obvinený poukazoval na neskoršie používanie nehnuteľnosti a úpravy dane podľa § 54. Na tomto základe spochybňoval aj výšku neoprávnene uplatnenej sumy. Najvyšší súd vychádzal zo skutku ustáleného nižšími súdmi a z predstierania podmienok nároku. Uznesenie neposkytuje samostatný výklad výpočtu úpravy podľa § 54 ani potvrdenie súm uvádzaných obhajobou.
+
+*NS SR, uznesenie zo dňa 14. 1. 2020, [4Tdo/78/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127916), ECLI:SK:NSSR:2020:1317010541.1.*
 
 ### § 54a — Úprava dane pri zmene rozsahu použitia nehnuteľného investičného majetku na podnikanie/mimo podnikania
 
