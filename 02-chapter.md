@@ -337,8 +337,12 @@ Odsek 2 posúva miesto dovozu do neskoršej fázy, ak tovar pri vstupe na územi
 
 - <a name="jud-sk-124863"></a>*NS SR* [8Sžfk/45/2020](https://www.nsud.sk/data/att/2e7/507424.bf4684.pdf#page=5) — 2020-11-25, PDF, s. 5 · [karta rozhodnutia](judikatura/NS-SR-8Sžfk-45-2020.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2004/222/20200101.html#paragraf-19) sa líši od znenia v komentári.
   > „Nepostačuje len samotné uvedenie DPH na faktúre, podstatné je, aby došlo k vzniku daňovej povinnosti v intenciách ustanovenia § 19 zákona o DPH, t. j. z titulu skutočného dodania tovaru.“
+
+  **Existencia plnenia a účasť na podvode.** Kasačný súd síce zdôraznil, že uvedenie dane na faktúre samo nepreukazuje dodanie tovaru, ale odmietol vyvodiť neunesenie dôkazného bremena bez objasnenia, či bola samotná existencia plnenia sporná. Ak sa existencia tovaru preukáže a správca dane odoprie odpočet pre podvod, podľa bodu 25 musí preukázať vedomú účasť alebo to, že daňový subjekt pre zanedbanie primeranej ostražitosti mohol alebo mal vedieť o svojej účasti na podvode. Kasačný súd rozsudok správneho súdu zrušil a vec vrátil na ďalšie konanie. [Body 17–26 a 29–30, s. 5–8](https://www.nsud.sk/data/att/2e7/507424.bf4684.pdf#page=5)
 - <a name="jud-sk-127266"></a>*NS SR* [2Sžfk/49/2017](https://www.nsud.sk/data/att/cb7/515189.c999c5.pdf#page=9) — 2020-02-26, PDF, s. 9 · [karta rozhodnutia](judikatura/NS-SR-2Sžfk-49-2017.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2004/222/20200101.html#paragraf-19) sa líši od znenia v komentári.
   > „V tejto súvislosti je však potrebné uviesť, že nepostačuje len samotné uvedenie DPH na faktúre, podstatné je, aby došlo k vzniku daňovej povinnosti v intenciách ustanovenia § 19 zákona o DPH, t. j. z titulu skutočného dodania tovaru.“
+
+  **Preukázanie konkrétneho dodania v druhom štvrťroku 2008.** Kasačný súd rozlišoval medzi uvedením dane na faktúre a skutočným dodaním plnenia, ktoré zakladalo uplatnené právo na odpočet. Pri faktúrach týkajúcich sa terasy a reklamných predmetov nepovažoval za preukázané dodanie v deklarovanom rozsahu tvrdeným dodávateľom. Posúdenie spojil s podmienkami odpočtu podľa § 49 zákona o DPH. Rozsudok krajského súdu zrušil a vec mu vrátil na ďalšie konanie. [Body 2, 41–47 a 49, s. 1 a 9–10](https://www.nsud.sk/data/att/cb7/515189.c999c5.pdf#page=1)
 
 **Výklad:**
 
@@ -351,6 +355,18 @@ Odseky 5 a 6 riešia osobitné modely zapojenia sprostredkovateľov – pri komi
 Odseky 8 a 9 sa týkajú cezhraničných dodaní – pri oslobodenom dodaní tovaru do iného členského štátu (§ 43) vzniká daňová povinnosť 15. dňom nasledujúceho mesiaca, alebo skôr dňom vyhotovenia faktúry, ak bola vyhotovená skôr; pri vývoze do tretieho štátu je rozhodujúci až deň colne potvrdeného výstupu tovaru z územia EÚ, nie deň fyzického odovzdania tovaru dopravcovi. Odsek 10 obsahuje komplexný osobitný mechanizmus zdaňovania zálohovaných obalov (napr. vratných fliaš) uvádzaných na trh spolu s tovarom – zdaňuje sa až ročný rozdiel medzi obalmi uvedenými na trh a vrátenými z trhu, s možnosťou záporného základu dane pri prevahe vrátených obalov (avšak nie u platiteľa, ktorý zároveň dodáva aj obaly, ktoré sám na trh ako prvý neuviedol). Odsek 11 napokon stanovuje osobitný okamih vzniku daňovej povinnosti (deň prijatia platby) pri dodaniach realizovaných prostredníctvom digitálnych platforiem uľahčujúcich predaj na diaľku podľa § 8 ods. 7 (tzv. fikcia dodávateľa pri elektronických trhoviskách).
 
 ---
+
+**Dodanie zachytené v prijatej faktúre.** V spore o odpočítanie dane za viaceré obdobia súd vychádzal z väzby vzniku daňovej povinnosti na dodanie tovaru. Žalobca poukazoval na jeho ďalší predaj. Súd odlíšil existenciu tovaru od preukázania náležitostí konkrétneho obchodu opísaného na prijatej faktúre.
+
+*NS SR, rozsudok zo dňa 24. 1. 2017, [1Sžf/22/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=150927), ECLI:SK:NSSR:2017:6014201706.1.*
+
+**Väzba na oslobodenie pri dodaní do iného členského štátu.** V spore za august 2008 najvyšší súd posudzoval ods. 1 v spojení s § 43. Český odberateľ nepriznal deklarované nadobudnutie a jeho konateľ poprel prevzatie tovaru vo fakturovanom rozsahu. Súd preto nepovažoval dodanie do iného členského štátu za hodnoverne preukázané.
+
+*NS SR, rozsudok zo dňa 24. 8. 2016, [6Sžf/3/2015](https://obcan.justice.sk/content/public/item/2a00df8f-b617-4fe5-aece-1db950693b0f), ECLI:SK:NSSR:2016:1011201237.2.*
+
+**Deň vzniku daňovej povinnosti pri nepreukázanom dodaní do zahraničia.** Pri dodávkach zo septembra 2008 krajský súd nezistil preukázanú prepravu tovaru do Českej republiky. Vznik daňovej povinnosti preto viazal na deň dodania tovaru v tuzemsku.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 10. 9. 2014, [2S/101/2011](https://obcan.justice.sk/content/public/item/cd2029c2-c64b-43ce-a8a4-4db7789947f9), ECLI:SK:KSBA:2014:1011201233.5.*
 
 ### § 20 — daňová povinnosť pri nadobudnutí tovaru z iného členského štátu
 

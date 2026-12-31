@@ -378,6 +378,10 @@ Odsek 4 zavádza (v nadväznosti na harmonizované právo EÚ) fikciu dodania to
 
 Odsek 6 zavádza tzv. komisionársku fikciu — komisionár konajúci vo vlastnom mene na cudzí účet sa z hľadiska DPH posudzuje, akoby tovar sám kúpil a sám predal, hoci civilnoprávne vlastníkom tovaru zostáva komitent. Odsek 7 rieši postavenie prevádzkovateľov elektronických trhovísk a platforiem, ktoré uľahčujú predaj tovaru tretích (najmä mimoúnijných) dodávateľov konečným spotrebiteľom — pri splnení podmienok (dodávateľ neusadený v EÚ, resp. dovoz v zásielkach do 150 eur) sa platforma fikciou považuje za osobu, ktorá tovar sama prijala od dodávateľa a sama ho dodala konečnému zákazníkovi, čím sa stáva plnohodnotným daňovým subjektom tohto reťazca namiesto pôvodného (často ťažko postihnuteľného) predávajúceho.
 
+**Dodanie tovaru pri preverovaní odpočtu za máj 2008.** Najvyšší súd spojil posúdenie odpočtu s otázkou, či sa fakturovaný obchod uskutočnil. V prejednávanej veci požadoval preukázanie dodania práve spoločnosťou označenou na faktúrach. Zistenia z daňového konania také dodanie podľa súdu nepotvrdili.
+
+*NS SR, rozsudok zo dňa 24. 8. 2016, [6Sžf/2/2015](https://obcan.justice.sk/content/public/item/dea5027d-d4f2-442b-8128-814f048e4d44), ECLI:SK:NSSR:2016:1011201238.2.*
+
 ### § 8a — Režim call-off stock
 
 > **§ 8a**
